@@ -1,0 +1,13 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.env
+*.gem
+*.rbc
+.bundle
+.config
+coverage/
+pkg/
+spec/reports/
+tmp/
+Gemfile.lock
+.ruby-gemset
+vendor/bundle
